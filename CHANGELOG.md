@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `hypersender-laravel` will be documented in this file.
+All notable changes to `hypersender-laravel-rust` will be documented in this file.
 
 ## v0.1.0
 

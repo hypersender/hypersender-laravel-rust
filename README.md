@@ -2,9 +2,9 @@
 
 <p align="center">
 <a href="https://github.com/hypersender/hypersender-laravel-rust/actions/workflows/ci.yml"><img src="https://github.com/hypersender/hypersender-laravel-rust/actions/workflows/ci.yml/badge.svg" alt="Build Status"></a>
-<a href="https://crates.io/crates/hypersender-laravel"><img src="https://img.shields.io/crates/v/hypersender-laravel" alt="Latest Stable Version"></a>
-<a href="https://crates.io/crates/hypersender-laravel"><img src="https://img.shields.io/crates/d/hypersender-laravel" alt="Total Downloads"></a>
-<a href="https://docs.rs/hypersender-laravel"><img src="https://img.shields.io/docsrs/hypersender-laravel" alt="docs.rs"></a>
+<a href="https://crates.io/crates/hypersender-laravel-rust"><img src="https://img.shields.io/crates/v/hypersender-laravel-rust" alt="Latest Stable Version"></a>
+<a href="https://crates.io/crates/hypersender-laravel-rust"><img src="https://img.shields.io/crates/d/hypersender-laravel-rust" alt="Total Downloads"></a>
+<a href="https://docs.rs/hypersender-laravel-rust"><img src="https://img.shields.io/docsrs/hypersender-laravel-rust" alt="docs.rs"></a>
 <a href="https://github.com/hypersender/hypersender-laravel-rust/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-brightgreen.svg" alt="License"></a>
 </p>
 
@@ -17,7 +17,7 @@ The official [Laravel Rust](https://laravel.com/rust) package for the Hypersende
 You can install the package with Cargo (Rust 1.99+):
 
 ```bash
-cargo add hypersender-laravel
+cargo add hypersender-laravel-rust
 ```
 
 Register the service provider in `src/app.rs`, then set `HYPERSENDER_WHATSAPP_API_KEY` and `HYPERSENDER_WHATSAPP_INSTANCE_ID` in `.env`:
@@ -25,12 +25,12 @@ Register the service provider in `src/app.rs`, then set `HYPERSENDER_WHATSAPP_AP
 ```rust
 Application::configure()
     .with_providers(|providers| {
-        providers.add(hypersender_laravel::HypersenderServiceProvider);
+        providers.add(hypersender_laravel_rust::HypersenderServiceProvider);
     })
 ```
 
 ```rust
-use hypersender_laravel::Whatsapp;
+use hypersender_laravel_rust::Whatsapp;
 use laravel::container::Inject;
 
 pub async fn send(whatsapp: Inject<Whatsapp>) -> laravel::Result<String> {
@@ -42,7 +42,7 @@ pub async fn send(whatsapp: Inject<Whatsapp>) -> laravel::Result<String> {
 
 # Official Documentation
 
-You can find the official documentation at [Hypersender Laravel Rust Documentation](https://docs.hypersender.com/v2/packages-and-sdks/laravel-rust/installation), and the API reference on [docs.rs](https://docs.rs/hypersender-laravel).
+You can find the official documentation at [Hypersender Laravel Rust Documentation](https://docs.hypersender.com/v2/packages-and-sdks/laravel-rust/installation), and the API reference on [docs.rs](https://docs.rs/hypersender-laravel-rust).
 
 ## Changelog
 

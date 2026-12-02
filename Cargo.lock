@@ -1019,7 +1019,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "hypersender-laravel"
+name = "hypersender-laravel-rust"
 version = "0.1.0"
 dependencies = [
  "laravel-rust",

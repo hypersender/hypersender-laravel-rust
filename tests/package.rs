@@ -1,5 +1,5 @@
-use hypersender_laravel::events::{MessageAck, MessageAny, MessagePhoneDelivered};
-use hypersender_laravel::{HypersenderServiceProvider, Otp, Sms, Whatsapp};
+use hypersender_laravel_rust::events::{MessageAck, MessageAny, MessagePhoneDelivered};
+use hypersender_laravel_rust::{HypersenderServiceProvider, Otp, Sms, Whatsapp};
 use laravel::event;
 use laravel::foundation::ApplicationBuilder;
 use laravel::http::Method;

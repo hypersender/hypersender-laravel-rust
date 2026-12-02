@@ -4,7 +4,7 @@
 //! ```ignore
 //! Application::configure()
 //!     .with_providers(|providers| {
-//!         providers.add(hypersender_laravel::HypersenderServiceProvider);
+//!         providers.add(hypersender_laravel_rust::HypersenderServiceProvider);
 //!     })
 //! ```
 

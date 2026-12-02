@@ -2,7 +2,7 @@
 //!
 //! ```ignore
 //! #[listener]
-//! pub async fn on_message(event: Event<hypersender_laravel::events::MessageAny>) {
+//! pub async fn on_message(event: Event<hypersender_laravel_rust::events::MessageAny>) {
 //!     tracing::info!(payload = %event.payload, "WhatsApp message");
 //! }
 //! ```
