@@ -1,0 +1,18 @@
+[package]
+name = "hypersender-laravel"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Send WhatsApp and SMS messages, OTP codes and handle webhooks from Laravel Rust with Hypersender."
+license = "MIT"
+repository = "https://github.com/hypersender/hypersender-laravel-rust"
+homepage = "https://hypersender.com"
+documentation = "https://docs.hypersender.com"
+readme = "README.md"
+keywords = ["laravel", "whatsapp", "sms", "otp", "hypersender"]
+categories = ["api-bindings", "web-programming"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE.md"]
+
+[dependencies]
+laravel-rust = { version = "0.1", default-features = false }
+serde_json = "1"
