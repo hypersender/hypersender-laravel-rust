@@ -10,7 +10,9 @@
 
 # Introduction
 
-The official [Laravel Rust](https://laravel.com/rust) package for the Hypersender WhatsApp API, SMS API, and OTP API. Send WhatsApp messages from your own number, send SMS from your Android phone, verify users with one-time codes, and receive webhooks as Laravel events.
+The official [Laravel Rust](https://laravel.com/rust) package for the [Hypersender](https://hypersender.com/en) WhatsApp API, SMS API, and OTP API. Send WhatsApp messages from your own number, send SMS from your Android phone, verify users with one-time codes, and receive webhooks as Laravel events.
+
+For a complete walkthrough, read [Laravel Rust WhatsApp: Send Messages With One Package](https://hypersender.com/en/blog/laravel-rust-whatsapp).
 
 # Installation
 
@@ -43,6 +45,12 @@ pub async fn send(whatsapp: Inject<Whatsapp>) -> laravel::Result<String> {
 # Official Documentation
 
 You can find the official documentation at [Hypersender Laravel Rust Documentation](https://docs.hypersender.com/v2/packages-and-sdks/laravel-rust/installation), and the API reference on [docs.rs](https://docs.rs/hypersender-laravel-rust).
+
+## Resources
+
+- [WhatsApp OTP API](https://hypersender.com/en/uses/whatsapp-otp) — send and verify one-time passcodes over WhatsApp
+- [All Hypersender SDKs](https://hypersender.com/en/sdks) — Rust, Laravel, Node.js, Python, and Go
+- [Pricing](https://hypersender.com/en/whatsapp-api-pricing) — flat monthly rate per number, unlimited messages
 
 ## Changelog
 
